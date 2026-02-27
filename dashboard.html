@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="loadTasks()">
+
+<div class="dashboard-container">
+    <h1>🚀 Task Dashboard</h1>
+
+    <div class="task-input">
+        <input type="text" id="title" placeholder="Task Title">
+        <input type="text" id="description" placeholder="Task Description">
+        <button onclick="addTask()">Add Task</button>
+    </div>
+
+    <ul id="taskList"></ul>
+
+    <button class="logout-btn" onclick="logout()">Logout</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
